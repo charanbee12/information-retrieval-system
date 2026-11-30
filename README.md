@@ -45,7 +45,7 @@ Python, NLTK, scikit-learn and Gradio.
 Clone the repository:
 
 ```bash
-git clone https://github.com/joyson-03/information-retrieval-system.git
+git clone https://github.com/charanbee12/information-retrieval-system.git
 cd information-retrieval-system
 ```
 
