@@ -259,7 +259,7 @@ def main():
         st.divider()
         st.metric("Shared documents", len(st.session_state.irs_docs))
         st.caption("Boolean retrieval and the incidence matrix use the same saved collection.")
-        st.markdown("[Source code on GitHub](https://github.com/joyson-03/information-retrieval-system)")
+        st.markdown("[Source code on GitHub](https://github.com/charanbee12/information-retrieval-system)")
         st.caption("Python · NLTK · scikit-learn · Streamlit")
 
     st.title("Information Retrieval System")
