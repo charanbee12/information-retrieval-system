@@ -1,4 +1,4 @@
-# Information Retrieval System (IRS)
+# IRS BY DHANAVATY CHARAN
 
 An interactive Information Retrieval System developed using
 Python, NLTK, scikit-learn and Gradio.
